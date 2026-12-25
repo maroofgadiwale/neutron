@@ -1,6 +1,6 @@
 # Prerequisites
-#
-- JDK 17 
+# Need to Have:
+- JDK 22
 - Maven 3.9 
 - MySQL 8
 
